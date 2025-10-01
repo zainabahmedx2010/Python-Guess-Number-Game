@@ -1,0 +1,19 @@
+# Date: Oct 1st 2025
+# This code is written by Zainab Ahmed using the python online compiler then pasted into notes app
+import random
+import time
+print("The computer is picking a random number...")
+number = random.choice(range(1, 101))
+time.sleep(1)
+print("The computer picked a number")
+guess = int(input("Take a guess: "))
+if guess == number:
+    print("You got the right number!")
+while guess != number:
+    if guess > number:
+        print("number is too high, try again")
+    elif guess < number:
+        print("number is too low, try again")
+    guess = int(input("Take a guess: "))
+    print("You finally got it correctly")
+    break
